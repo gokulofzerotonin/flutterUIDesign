@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zerotonin – Dual UI Preview</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="demo-header">
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <img src="assets/logo-symbol.svg" height="28" id="demo-logo" />
+      <span id="demo-title">Doctor App – Responsive Prototype</span>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <div class="view-switcher desktop-only">
+        <a href="app.html"
+          style="color: var(--text-muted); font-size: 11px; text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Live
+          App View</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="devices">
+
+    <!-- MOBILE -->
+    <div class="device phone">
+      <div class="device-header">
+        <button class="back-btn" onclick="goBack()">←</button>
+        <img src="assets/logo-symbol.svg" />
+        <span>📱</span>
+      </div>
+      <div class="device-body" id="phone"></div>
+    </div>
+
+    <!-- TABLET -->
+    <div class="device tablet">
+      <div class="device-header">
+        <button class="back-btn" onclick="goBack()">←</button>
+        <img src="assets/logo-symbol.svg" />
+        <span>📱Tablet</span>
+      </div>
+      <div class="device-body" id="tablet"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
